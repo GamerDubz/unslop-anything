@@ -254,10 +254,8 @@ Or just ask in your own words ("review my app for AI slop") and the agent picks 
 - **One project, for the whole team:** run `npx unslop-anything --project` in the project and commit the folder it creates
 - **Any other agent that reads `SKILL.md`:** `npx unslop-anything --dir path/to/its/skills`
 - **As a Claude Code plugin:** `/plugin marketplace add erkamyaman/unslop-anything`, then `/plugin install unslop-anything@unslop-anything`
-- **As a Codex plugin:** `codex plugin marketplace add erkamyaman/unslop-anything`, then `codex plugin add unslop-anything@unslop-anything`
+- **As a Codex plugin:** `codex plugin marketplace add erkamyaman/unslop-anything`, then `codex plugin add unslop-anything@unslop-anything` (the repo also ships `.agents/plugins/marketplace.json` for agents that read it)
 - **With the open skills installer:** `npx skills add erkamyaman/unslop-anything`
-
-Agents that support `.agents/plugins/marketplace.json` can also discover the plugin from the repository.
 - **By hand:** copy `skills/unslop-anything` from this repo into your agent's skills folder
 
 The skill is `SKILL.md`, a `reference/` folder it reads on demand, and the detector in `scripts/`.
